@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Runtime output
+reports/*.json
+reports/*.html
+*.log
+
+# Secrets
+*.env
+config/*.secret.*
+
+# OS
+.DS_Store
+Thumbs.db

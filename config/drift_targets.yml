@@ -1,0 +1,14 @@
+monitor:
+  paths:
+    - C:\Windows\System32\drivers\etc
+    - C:\ProgramData
+    - /etc
+
+  file_types:
+    - .conf
+    - .ini
+    - .yaml
+    - .yml
+    - .json
+
+hashing: sha256
